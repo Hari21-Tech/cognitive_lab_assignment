@@ -1,0 +1,17 @@
+Ticket_ID,Ticket_Text
+T01,Laptop is not working when connected to campus Wi-Fi. I don't know what changed.
+T02,The LMS crashes while opening. Please help.
+T03,I tried restarting the Python when I use mobile hotspot. It works on another computer.
+T04,I couldn't connect to the printer on my laptop. Please resolve it.
+T05,The lms is showing an error. Is there another solution?
+T06,Why isn't the portal opening?
+T07,Email me at helpdesk@university.edu.
+T08,Password is running slowly on my laptop. The same problem occurs again.
+T09,I reinstalled the WiFi before the assignment deadline. I don't know what changed.
+T10,I cannot access the server before the assignment deadline. The same problem occurs again.
+T11,The printer was working yesterday. Is there another solution?
+T12,The MATLAB is showing an error. I don't know what changed.
+T13,The LMS says 'Not Submitted'.
+T14,Only 2 of 30 PCs boot after 3.5 hours.
+T15,I cannot access the projector during the lab. Please help.
+T16,The laptop has stopped syncing. Please help.
